@@ -17,3 +17,4 @@ In addition to that you have the Vcc on pin 8, and GND on pin 1. These need to b
 
 For the HVPC side, RX pin is on the orange listed pin, and TX is on the yellow pin. 
 For the high-voltage side for the level-shifter, there is a 5v and GND output on the J3 connector. 
+![](https://github.com/Zethian/C11204-01/blob/master/Skiss.png)
